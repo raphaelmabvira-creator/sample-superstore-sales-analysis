@@ -55,7 +55,7 @@ large orders are part of the business and should be included and not removed bec
 
 
 ## Power BI Dashboard
-
+![Power BI Sales Dashboard](Dashboard_Screenshot.png)
 The Power BI dashboard includes:
 - Five KPI cards.
 - Sales by Product Category.
