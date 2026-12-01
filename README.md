@@ -28,7 +28,7 @@ The project demonstrates an end to end data analytics workflow, from data cleani
 ## Key Business Findings
 
 ### Sales
-- Sales has a couple of outlier values which were kept because These are real sales transactions, not obvious data entry errors
+- Sales has a couple of outlier values which were kept because These are real sales transactions, not obvious data entry errors,
 large orders are part of the business and should be included and not removed because them would change the overall picture of sales performance. 
  
 ### Product Category Performance
